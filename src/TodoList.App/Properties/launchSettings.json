@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "TodoList.App": {
+      "commandName": "Project"
+    }
+  }
+}
